@@ -1,16 +1,16 @@
 {
   "input": "/home/runner/work/_temp/cs2-signature/client/game/csgo/bin/win64/client.dll",
-  "build_id": "27215354",
-  "file_size": 39173784,
-  "coff_timestamp": 1796674819,
+  "build_id": "27459479",
+  "file_size": 39175832,
+  "coff_timestamp": 1797295495,
   "text_rva": "0x1000",
-  "text_size": 27969072,
+  "text_size": 27971552,
   "autodirector_view_override": {
     "status": "compatible",
     "matches": 1,
-    "patch_rva": "0xb9763d",
+    "patch_rva": "0xb9766d",
     "view_setup_move": "48 8b d3",
-    "get_observer_state_rva": "0xba5150",
-    "normal_setup_jump_target_rva": "0xb97797"
+    "get_observer_state_rva": "0xba5180",
+    "normal_setup_jump_target_rva": "0xb977c7"
   }
 }
